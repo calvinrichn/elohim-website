@@ -1,0 +1,327 @@
+{
+  "common": {
+    "companyName": "Elohim Security & Electric",
+    "tagline": "Trusted Security & Electricity",
+    "whatsapp": "WhatsApp",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "requestQuote": "Request Quote",
+    "contactUs": "Contact Us",
+    "learnMore": "Learn More",
+    "viewProjects": "View Projects",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About Us",
+    "contact": "Contact",
+    "quote": "Quote",
+    "admin": "Admin",
+    "login": "Login",
+    "logout": "Logout",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "status": "Status",
+    "actions": "Actions",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "sending": "Sending...",
+    "sent": "Sent!",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About Us",
+    "contact": "Contact",
+    "quote": "Quote",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "projects": "Projects",
+      "about": "About Us",
+      "contact": "Contact",
+      "quote": "Quote"
+    }
+  },
+  "hero": {
+    "title": "Your home safe with electricity done right",
+    "subtitle": "Specialists in residential/commercial electrical and electronic security systems in Matola and Maputo",
+    "ctaPrimary": "Get Quote on WhatsApp",
+    "ctaSecondary": "View Services",
+    "trustedBy": "Trusted by hundreds of clients in Mozambique"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Complete solutions for your security and electrical needs",
+    "categories": {
+      "electricity": "Electricity",
+      "security": "Electronic Security"
+    },
+    "items": {
+      "cctv": {
+        "title": "CCTV",
+        "description": "Analog and IP cameras, DVR/NVR, mobile viewing"
+      },
+      "electricFence": {
+        "title": "Electric Fence",
+        "description": "Installation, maintenance, energizer, cut alarm"
+      },
+      "automaticGate": {
+        "title": "Automatic Gate",
+        "description": "Sliding and swing gate motors, remote, sensors"
+      },
+      "alarm": {
+        "title": "Alarm System",
+        "description": "Intrusion alarm, sensors, siren, monitoring"
+      },
+      "panic": {
+        "title": "Panic Button",
+        "description": "Fixed panic button and remote control"
+      },
+      "intercom": {
+        "title": "Video Intercom",
+        "description": "Access control with video and audio"
+      },
+      "accessControl": {
+        "title": "Access Control",
+        "description": "Code, card, biometric, facial recognition"
+      },
+      "fireDetection": {
+        "title": "Fire & Smoke Detection",
+        "description": "Fire detection and alarm systems"
+      },
+      "securityLighting": {
+        "title": "Security Lighting",
+        "description": "Floodlights with motion sensors"
+      },
+      "residentialElectric": {
+        "title": "Residential Electrical",
+        "description": "Complete installation, panels, outlets, lighting, showers, AC"
+      },
+      "commercialElectric": {
+        "title": "Commercial Electrical",
+        "description": "Shops, offices, warehouses, factories, institutions"
+      },
+      "solar": {
+        "title": "Solar Energy",
+        "description": "Panels + inverter + batteries, complete installation"
+      },
+      "generator": {
+        "title": "Generator & UPS",
+        "description": "For power outages, inverters, stabilizers"
+      },
+      "grounding": {
+        "title": "Grounding & Protection",
+        "description": "Lightning protection and surge protection"
+      },
+      "maintenance": {
+        "title": "Maintenance & Repair",
+        "description": "Fault detection, short circuit, preventive and corrective"
+      },
+      "certification": {
+        "title": "Certification & Projects",
+        "description": "Technical report, electrical project design/rectification"
+      }
+    }
+  },
+  "projects": {
+    "title": "Our Projects",
+    "subtitle": "Work completed with quality and professionalism",
+    "viewAll": "View All Projects",
+    "categories": {
+      "all": "All",
+      "cctv": "CCTV",
+      "electricFence": "Electric Fence",
+      "automaticGate": "Automatic Gate",
+      "alarm": "Alarm",
+      "electricity": "Electricity",
+      "solar": "Solar"
+    }
+  },
+  "about": {
+    "title": "About Elohim Security & Electric",
+    "subtitle": "Your trusted company in Matola and Maputo",
+    "mission": "To be the trusted company in Matola and Maputo for those who want a safe home with properly done electricity. Known for honest work, fair price, clean installation and fast assistance.",
+    "vision": "Grow from residential jobs to contracts with companies, condominiums and institutions, maintaining quality and closeness to the client.",
+    "values": [
+      {
+        "title": "Honesty",
+        "description": "Fair prices, no surprises. What we agree is what we charge."
+      },
+      {
+        "title": "Quality",
+        "description": "Clean, organized installations within technical standards."
+      },
+      {
+        "title": "Speed",
+        "description": "Fast assistance when you need it. We're close to you."
+      },
+      {
+        "title": "Professionalism",
+        "description": "Qualified, certified team with proven experience."
+      }
+    ],
+    "stats": {
+      "clients": "Satisfied Clients",
+      "projects": "Completed Projects",
+      "years": "Years of Experience",
+      "team": "Qualified Professionals"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're ready to help with your project",
+    "form": {
+      "name": "Full Name",
+      "phone": "Phone / WhatsApp",
+      "email": "Email",
+      "neighborhood": "Neighborhood",
+      "city": "City",
+      "serviceType": "Service Type",
+      "propertyType": "Property Type",
+      "quantity": "Quantity (e.g. number of cameras)",
+      "message": "Message / Details",
+      "submit": "Submit Quote Request",
+      "success": "Request sent successfully! We'll contact you soon.",
+      "error": "Error sending. Please try again or contact us directly."
+    },
+    "info": {
+      "whatsapp": "Direct WhatsApp",
+      "phone": "Call Now",
+      "email": "Send Email",
+      "address": "Matola / Maputo, Mozambique",
+      "hours": "Monday to Saturday: 8am - 6pm"
+    },
+    "map": {
+      "title": "Our Location",
+      "description": "We serve all of Matola and Maputo"
+    }
+  },
+  "quote": {
+    "title": "Quote Request",
+    "subtitle": "Fill out the form and receive a personalized proposal",
+    "steps": {
+      "service": "Service",
+      "details": "Details",
+      "contact": "Contact",
+      "confirm": "Confirm"
+    },
+    "serviceType": {
+      "label": "What service do you need?",
+      "placeholder": "Select a service"
+    },
+    "propertyType": {
+      "label": "Property type",
+      "options": {
+        "house": "House",
+        "shop": "Shop / Commercial",
+        "office": "Office",
+        "warehouse": "Warehouse / Factory",
+        "condominium": "Condominium",
+        "institution": "Institution / School",
+        "other": "Other"
+      }
+    },
+    "city": {
+      "label": "City / Zone",
+      "options": {
+        "matola": "Matola",
+        "maputo": "Maputo",
+        "other": "Other zone"
+      }
+    }
+  },
+  "footer": {
+    "description": "Your trusted company for electronic security and electrical installations in Matola and Maputo.",
+    "quickLinks": "Quick Links",
+    "services": {
+      "title": "Services",
+      "items": {
+        "cctv": {
+          "title": "CCTV / CFTV"
+        },
+        "electricFence": {
+          "title": "Electric Fence"
+        },
+        "automaticGate": {
+          "title": "Automatic Gate"
+        },
+        "alarm": {
+          "title": "Alarm System"
+        },
+        "electricity": {
+          "title": "Electricity"
+        },
+        "solar": {
+          "title": "Solar Energy"
+        },
+        "residentialElectric": {
+          "title": "Residential Electricity"
+        }
+      }
+    },
+    "contactInfo": "Contacts",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "address": "Matola, Mozambique",
+    "hours": "Mon-Fri 8am-5pm"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "quotes": "Quote Requests",
+    "services": "Services Management",
+    "projects": "Projects Management",
+    "settings": "Settings",
+    "stats": {
+      "totalQuotes": "Total Requests",
+      "newQuotes": "New Requests",
+      "pendingQuotes": "Under Review",
+      "completedQuotes": "Completed"
+    },
+    "quoteStatus": {
+      "new": "New",
+      "contacted": "Contacted",
+      "quoted": "Quoted",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "completed": "Completed"
+    },
+    "form": {
+      "title": "Title",
+      "slug": "Slug (URL)",
+      "description": "Description",
+      "shortDescription": "Short Description",
+      "category": "Category",
+      "icon": "Icon",
+      "image": "Image",
+      "features": "Features (one per line)",
+      "priceExample": "Price Example",
+      "isActive": "Active",
+      "order": "Order",
+      "images": "Images",
+      "coverImage": "Cover Image",
+      "location": "Location",
+      "isPublished": "Published"
+    }
+  },
+  "seo": {
+    "defaultTitle": "Elohim Security & Electric - Security & Electricity in Matola and Maputo",
+    "defaultDescription": "Company specialized in CCTV, electric fence, automatic gate, alarm, residential/commercial electrical, solar energy. Get free quote!",
+    "keywords": "CCTV Matola, electric fence Maputo, electrician Matola, automatic gate, home alarm, solar energy Mozambique"
+  }
+}

@@ -1,0 +1,52 @@
+/* Elohim visual identity: bright surfaces, deep charcoal and a confident orange accent. */
+:root {
+  --p-bg: #ffffff;
+  --p-surface: #f5f7f8;
+  --p-ink: #171d25;
+  --p-muted: #64707d;
+  --p-accent: #f05a28;
+  --p-accent-ink: #ffffff;
+  --p-action: #f05a28;
+  --p-action-ink: #ffffff;
+  --p-inv-bg: #111923;
+  --p-inv-surface: #1b2632;
+  --p-inv-ink: #ffffff;
+  --p-inv-muted: #aab4bf;
+  --p-inv-accent: #ff713f;
+  --p-inv-accent-ink: #ffffff;
+  --p-inv-action: #f05a28;
+  --p-inv-action-ink: #ffffff;
+  --font-display: var(--font-hanken), Inter, Arial, sans-serif;
+  --font-text: var(--font-hanken), Inter, Arial, sans-serif;
+  --display-weight: 700;
+  --display-tracking: -0.04em;
+  --display-tracking-xl: -0.055em;
+}
+
+.nav__logo-sub { font: 600 10px/1 var(--font-text); letter-spacing: .13em; text-transform: uppercase; color: #6b7682; margin-left: 8px; align-self: center; }
+
+.wa-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 50px;
+  padding: 0 19px;
+  border-radius: 999px;
+  color: #fff;
+  background: #159b63;
+  box-shadow: 0 10px 30px rgb(17 40 32 / 22%);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.wa-float:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgb(17 40 32 / 28%); }
+.wa-float svg { width: 19px; height: 19px; flex: none; }
+@media (max-width: 620px) {
+  .wa-float { right: 14px; bottom: 14px; min-height: 46px; padding: 0 15px; }
+}

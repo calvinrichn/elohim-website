@@ -1,0 +1,327 @@
+{
+  "common": {
+    "companyName": "Elohim Security & Electric",
+    "tagline": "Segurança e Eletricidade de Confiança",
+    "whatsapp": "WhatsApp",
+    "phone": "Telefone",
+    "email": "Email",
+    "address": "Endereço",
+    "requestQuote": "Pedir Orçamento",
+    "contactUs": "Contacte-nos",
+    "learnMore": "Saiba Mais",
+    "viewProjects": "Ver Projetos",
+    "services": "Serviços",
+    "projects": "Projetos",
+    "about": "Sobre Nós",
+    "contact": "Contacto",
+    "quote": "Orçamento",
+    "admin": "Admin",
+    "login": "Entrar",
+    "logout": "Sair",
+    "loading": "A carregar...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Criar",
+    "search": "Pesquisar",
+    "filter": "Filtrar",
+    "status": "Estado",
+    "actions": "Ações",
+    "confirm": "Confirmar",
+    "back": "Voltar",
+    "next": "Seguinte",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "sending": "A enviar...",
+    "sent": "Enviado!",
+    "required": "Obrigatório",
+    "optional": "Opcional"
+  },
+  "nav": {
+    "home": "Início",
+    "services": "Serviços",
+    "projects": "Projetos",
+    "about": "Sobre Nós",
+    "contact": "Contacto",
+    "quote": "Orçamento",
+    "nav": {
+      "home": "Início",
+      "services": "Serviços",
+      "projects": "Projetos",
+      "about": "Sobre Nós",
+      "contact": "Contacto",
+      "quote": "Orçamento"
+    }
+  },
+  "hero": {
+    "title": "A sua casa segura e com eletricidade bem feita",
+    "subtitle": "Especialistas em eletricidade residencial/comercial e sistemas de segurança eletrónica em Matola e Maputo",
+    "ctaPrimary": "Pedir Orçamento no WhatsApp",
+    "ctaSecondary": "Ver Serviços",
+    "trustedBy": "Confiado por centenas de clientes em Moçambique"
+  },
+  "services": {
+    "title": "Os Nossos Serviços",
+    "subtitle": "Soluções completas para a sua segurança e necessidades elétricas",
+    "categories": {
+      "electricity": "Eletricidade",
+      "security": "Segurança Eletrónica"
+    },
+    "items": {
+      "cctv": {
+        "title": "CCTV / CFTV",
+        "description": "Câmaras analógicas e IP, DVR/NVR, visualização no telemóvel"
+      },
+      "electricFence": {
+        "title": "Cerca Elétrica",
+        "description": "Instalação, manutenção, energizador, alarme de corte"
+      },
+      "automaticGate": {
+        "title": "Portão Automático",
+        "description": "Motores para portão de correr e de abrir, comando, sensores"
+      },
+      "alarm": {
+        "title": "Sistema de Alarme",
+        "description": "Alarme contra intrusão, sensores, sirene, monitoramento"
+      },
+      "panic": {
+        "title": "Botão de Pânico",
+        "description": "Botão de pânico fixo e comando remoto"
+      },
+      "intercom": {
+        "title": "Vídeo-Porteiro / Intercomunicador",
+        "description": "Controlo de acesso com vídeo e áudio"
+      },
+      "accessControl": {
+        "title": "Controlo de Acesso",
+        "description": "Código, cartão, biométrico, reconhecimento facial"
+      },
+      "fireDetection": {
+        "title": "Detetor de Fumo e Incêndio",
+        "description": "Sistemas de deteção e alarme de incêndio"
+      },
+      "securityLighting": {
+        "title": "Iluminação de Segurança",
+        "description": "Holofotes com sensor de movimento"
+      },
+      "residentialElectric": {
+        "title": "Eletricidade Residencial",
+        "description": "Instalação completa, quadros, tomadas, iluminação, chuveiros, AC"
+      },
+      "commercialElectric": {
+        "title": "Eletricidade Comercial",
+        "description": "Lojas, escritórios, armazéns, fábricas, instituições"
+      },
+      "solar": {
+        "title": "Energia Solar",
+        "description": "Painéis + inversor + baterias, instalação completa"
+      },
+      "generator": {
+        "title": "Gerador e UPS",
+        "description": "Para falta de energia, inversores, estabilizadores"
+      },
+      "grounding": {
+        "title": "Aterramento e Proteção",
+        "description": "Proteção contra descargas atmosféricas"
+      },
+      "maintenance": {
+        "title": "Manutenção e Reparação",
+        "description": "Deteção de avarias, curto-circuito, preventiva e corretiva"
+      },
+      "certification": {
+        "title": "Certificação e Projetos",
+        "description": "Relatório técnico, elaboração/retificação de projetos elétricos"
+      }
+    }
+  },
+  "projects": {
+    "title": "Os Nossos Projetos",
+    "subtitle": "Trabalhos realizados com qualidade e profissionalismo",
+    "viewAll": "Ver Todos os Projetos",
+    "categories": {
+      "all": "Todos",
+      "cctv": "CCTV",
+      "electricFence": "Cerca Elétrica",
+      "automaticGate": "Portão Automático",
+      "alarm": "Alarme",
+      "electricity": "Eletricidade",
+      "solar": "Solar"
+    }
+  },
+  "about": {
+    "title": "Sobre a Elohim Security & Electric",
+    "subtitle": "A sua empresa de confiança em Matola e Maputo",
+    "mission": "Ser a empresa de confiança em Matola e Maputo para quem quer casa segura e com eletricidade bem feita. Conhecida por trabalho honesto, preço justo, instalação limpa e assistência rápida.",
+    "vision": "Crescer de trabalhos residenciais para contratos com empresas, condomínios e instituições, mantendo a qualidade e proximidade com o cliente.",
+    "values": [
+      {
+        "title": "Honestidade",
+        "description": "Preços justos, sem surpresas. O que combinamos é o que cobramos."
+      },
+      {
+        "title": "Qualidade",
+        "description": "Instalações limpas, organizadas e dentro das normas técnicas."
+      },
+      {
+        "title": "Rapidez",
+        "description": "Assistência rápida quando precisar. Estamos perto de si."
+      },
+      {
+        "title": "Profissionalismo",
+        "description": "Equipa qualificada, certificada e com experiência comprovada."
+      }
+    ],
+    "stats": {
+      "clients": "Clientes Satisfeitos",
+      "projects": "Projetos Concluídos",
+      "years": "Anos de Experiência",
+      "team": "Profissionais Qualificados"
+    }
+  },
+  "contact": {
+    "title": "Contacte-nos",
+    "subtitle": "Estamos prontos para ajudar com o seu projeto",
+    "form": {
+      "name": "Nome Completo",
+      "phone": "Telefone / WhatsApp",
+      "email": "Email",
+      "neighborhood": "Bairro",
+      "city": "Cidade",
+      "serviceType": "Tipo de Serviço",
+      "propertyType": "Tipo de Local",
+      "quantity": "Quantidade (ex: nº de câmaras)",
+      "message": "Mensagem / Detalhes",
+      "submit": "Enviar Pedido de Orçamento",
+      "success": "Pedido enviado com sucesso! Entraremos em contacto em breve.",
+      "error": "Erro ao enviar. Tente novamente ou contacte-nos diretamente."
+    },
+    "info": {
+      "whatsapp": "WhatsApp Direto",
+      "phone": "Ligar Agora",
+      "email": "Enviar Email",
+      "address": "Matola / Maputo, Moçambique",
+      "hours": "Segunda a Sábado: 8h - 18h"
+    },
+    "map": {
+      "title": "A Nossa Localização",
+      "description": "Atendemos em toda a Matola e Maputo"
+    }
+  },
+  "quote": {
+    "title": "Pedido de Orçamento",
+    "subtitle": "Preencha o formulário e receba uma proposta personalizada",
+    "steps": {
+      "service": "Serviço",
+      "details": "Detalhes",
+      "contact": "Contacto",
+      "confirm": "Confirmar"
+    },
+    "serviceType": {
+      "label": "Que serviço precisa?",
+      "placeholder": "Selecione um serviço"
+    },
+    "propertyType": {
+      "label": "Tipo de local",
+      "options": {
+        "house": "Casa",
+        "shop": "Loja / Comércio",
+        "office": "Escritório",
+        "warehouse": "Armazém / Fábrica",
+        "condominium": "Condomínio",
+        "institution": "Instituição / Escola",
+        "other": "Outro"
+      }
+    },
+    "city": {
+      "label": "Cidade / Zona",
+      "options": {
+        "matola": "Matola",
+        "maputo": "Maputo",
+        "other": "Outra zona"
+      }
+    }
+  },
+  "footer": {
+    "description": "A sua empresa de confiança para segurança eletrónica e instalações elétricas em Matola e Maputo.",
+    "quickLinks": "Links Rápidos",
+    "services": {
+      "title": "Serviços",
+      "items": {
+        "cctv": {
+          "title": "CCTV / CFTV"
+        },
+        "electricFence": {
+          "title": "Cerca Elétrica"
+        },
+        "automaticGate": {
+          "title": "Portão Automático"
+        },
+        "alarm": {
+          "title": "Sistema de Alarme"
+        },
+        "electricity": {
+          "title": "Eletricidade"
+        },
+        "solar": {
+          "title": "Energia Solar"
+        },
+        "residentialElectric": {
+          "title": "Eletricidade Residencial"
+        }
+      }
+    },
+    "contactInfo": "Contactos",
+    "followUs": "Siga-nos",
+    "rights": "Todos os direitos reservados.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Uso",
+    "address": "Matola, Moçambique",
+    "hours": "Seg-Sex 08h-17h"
+  },
+  "admin": {
+    "dashboard": "Painel de Controlo",
+    "quotes": "Pedidos de Orçamento",
+    "services": "Gestão de Serviços",
+    "projects": "Gestão de Projetos",
+    "settings": "Definições",
+    "stats": {
+      "totalQuotes": "Total de Pedidos",
+      "newQuotes": "Novos Pedidos",
+      "pendingQuotes": "Em Análise",
+      "completedQuotes": "Concluídos"
+    },
+    "quoteStatus": {
+      "new": "Novo",
+      "contacted": "Contactado",
+      "quoted": "Orçamentado",
+      "approved": "Aprovado",
+      "rejected": "Rejeitado",
+      "completed": "Concluído"
+    },
+    "form": {
+      "title": "Título",
+      "slug": "Slug (URL)",
+      "description": "Descrição",
+      "shortDescription": "Descrição Curta",
+      "category": "Categoria",
+      "icon": "Ícone",
+      "image": "Imagem",
+      "features": "Características (uma por linha)",
+      "priceExample": "Exemplo de Preço",
+      "isActive": "Ativo",
+      "order": "Ordem",
+      "images": "Imagens",
+      "coverImage": "Imagem de Capa",
+      "location": "Localização",
+      "isPublished": "Publicado"
+    }
+  },
+  "seo": {
+    "defaultTitle": "Elohim Security & Electric - Segurança e Eletricidade em Matola e Maputo",
+    "defaultDescription": "Empresa especializada em CCTV, cerca elétrica, portão automático, alarme, eletricidade residencial/comercial, energia solar. Peça orçamento grátis!",
+    "keywords": "CCTV Matola, cerca elétrica Maputo, eletricista Matola, portão automático, alarme residencial, energia solar Moçambique"
+  }
+}
